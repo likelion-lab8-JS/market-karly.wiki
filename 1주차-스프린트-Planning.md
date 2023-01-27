@@ -1,4 +1,4 @@
-Welcome to the main-project wiki!
+
 
 ### 오리엔테이션 이후, 프로세스
 
