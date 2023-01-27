@@ -1,4 +1,4 @@
-
+https://www.notion.so/week-1-936ff8e1bf2245e1b125c8d60f77ae7e
 
 ## 오리엔테이션 이후, 프로세스
 
