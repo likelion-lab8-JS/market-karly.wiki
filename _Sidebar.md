@@ -10,6 +10,7 @@
 
 - [2023년 1월 27일 금요일](https://github.com/likelion-lab8-JS/market-karly/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-Planning)
 - [2023년 1월 31일 화요일](https://github.com/likelion-lab8-JS/market-karly/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023년 2월 1일 수요일](https://github.com/likelion-lab8-JS/market-karly/wiki/2023-2%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
