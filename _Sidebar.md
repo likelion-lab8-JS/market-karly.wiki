@@ -20,9 +20,9 @@
 <details>
 <summary> 🧐 주간 스프린트 회의</summary>
 
-- [Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-1)
-- [Sprint2](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-2)
-- [Sprint3]()
+- [Team Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-1)
+- [Team Sprint2](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-2)
+- [Team Sprint3]()
 
 </details>
 
