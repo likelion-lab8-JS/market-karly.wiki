@@ -33,7 +33,7 @@
 
 ## 주간 스프린트 회의
 
-|[🌳 Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-1)|[🌳 Sprint2]()|[🌳 Sprint3]()|
+|[🌳Team Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-1)|[🌳Team Sprint2]()|[🌳Team Sprint3]()|
 |---|---|---|
 |1월 27일 ~ 2월 1일|2월 2일 ~ 5일|2월 6일 ~ 8일|
 
