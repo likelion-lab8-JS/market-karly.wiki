@@ -20,7 +20,7 @@
 <summary> 🧐 주간 스프린트 회의</summary>
 
 - [Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-1)
-- [Sprint2]()
+- [Sprint2](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-2)
 - [Sprint3]()
 
 </details>
@@ -29,7 +29,7 @@
 <summary>🤦‍♂️ 주간 스프린트 회고</summary>
 
 - [Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/Sprint-1)
-- [Sprint2](https://github.com/likelion-lab8-JS/market-karly/wiki/%F0%9F%8C%B3-Team-Sprint-2)
+- [Sprint2]()
 - [Sprint3]()
 
 </details>
