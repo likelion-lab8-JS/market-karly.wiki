@@ -42,3 +42,7 @@
 |[Sprint1](https://github.com/likelion-lab8-JS/market-karly/wiki/Sprint-1)|[Sprint2](https://github.com/likelion-lab8-JS/market-karly/wiki/Sprint-2)|Sprint3|
 |---|---|---|
 |1월 27일 ~ 2월 1일|2월 2일 ~ 5일|2월 6일 ~ 8일|
+
+2023년 1월 31일 
+작성자 : 김하연
+
