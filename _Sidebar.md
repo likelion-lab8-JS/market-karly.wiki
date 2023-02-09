@@ -41,3 +41,4 @@
 
 - [git flow branch 전략](https://www.notion.so/week-1-936ff8e1bf2245e1b125c8d60f77ae7e)
 - [코딩 컨벤션](https://www.notion.so/week-1-936ff8e1bf2245e1b125c8d60f77ae7e)
+- [웹접근성 체크리스트](https://github.com/likelion-lab8-JS/market-karly/wiki/%EC%9B%B9%EC%A0%91%EA%B7%BC%EC%84%B1-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8)
